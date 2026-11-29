@@ -1,2 +1,2 @@
-// List all documents
+// my comment
 db.school.find()
